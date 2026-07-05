@@ -1,0 +1,5 @@
+game:GetService("Players").LocalPlayer.Server.HasFasterAttacks.Value = true
+game:GetService("Players").LocalPlayer.Server.HasStrongerPunches.Value = true
+game:GetService("Players").LocalPlayer.Server.HasX2ClanXP.Value = true
+game:GetService("Players").LocalPlayer.Server.HasX2Kills.Value = true
+game:GetService("Players").LocalPlayer.Server.HasX2XP.Value = true
